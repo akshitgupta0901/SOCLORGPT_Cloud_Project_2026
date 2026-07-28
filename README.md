@@ -10,7 +10,7 @@ BCSE355L — Cloud Architecture Design
 Instructor: Dr. Priya V
 
 ## Team Members
-Akshit (individual project — all components completed solely by this student)
+Akshit Gupta (Reg No: 24BIT0397) — individual project, all components completed solely by this student
 
 ## Problem Statement
 Security Operation Centers (SOCs) face an escalating volume of cloud-native log data — AWS CloudTrail API events, VPC Flow Logs, GuardDuty findings, and application logs — that far exceeds what analysts can manually triage. Existing SIEM tools rely on static, rule-based correlation, producing high false-positive rates and burying genuine attack signals under routine activity. Most existing LLM-based approaches analyze a single log source in isolation or apply generic text-chunking methods poorly suited to structured, high-volume log formats.

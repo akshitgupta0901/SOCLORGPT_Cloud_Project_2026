@@ -1,5 +1,8 @@
 # Work Distribution
 
+**Name:** Akshit Gupta
+**Registration No.:** 24BIT0397
+
 This project is being completed individually. All responsibilities below are carried out by the sole team member.
 
 | Activity | Responsible |
