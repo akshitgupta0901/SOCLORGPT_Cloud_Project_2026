@@ -1,23 +1,23 @@
 # Work Distribution
 
-**Name:** Akshit Gupta
-**Registration No.:** 24BIT0397
-
-This project is being completed individually. All responsibilities below are carried out by the sole team member.
+**Team Members:**
+- Akshit Gupta (Reg No: 24BIT0397)
+- Abhishek Mitra (Reg No: 24BIT0477)
+- Mehul Srivastava (Reg No: 24BIT0251)
 
 | Activity | Responsible |
 |---|---|
-| Literature Survey (15 papers) | Self |
-| Research Gap Analysis | Self |
-| Objectives & Novelty Summary | Self |
-| AWS Cloud Architecture Design | Self |
-| System Architecture Design | Self |
-| Dataset Selection & Preprocessing | Self |
-| Frontend Development (Phase-II) | Self |
-| Backend Development (Phase-II) | Self |
-| AI/ML Pipeline Implementation (Phase-II) | Self |
-| AWS Service Integration (Phase-II) | Self |
-| Testing (Phase-II) | Self |
-| Documentation | Self |
-| Presentation | Self |
-| GitHub Repository Management | Self |
+| Literature Survey (15 papers) | All team members |
+| Research Gap Analysis | All team members |
+| Objectives & Novelty Summary | All team members |
+| AWS Cloud Architecture Design | All team members |
+| System Architecture Design | All team members |
+| Dataset Selection & Preprocessing | All team members |
+| Frontend Development (Phase-II) | TBD |
+| Backend Development (Phase-II) | TBD |
+| AI/ML Pipeline Implementation (Phase-II) | TBD |
+| AWS Service Integration (Phase-II) | TBD |
+| Testing (Phase-II) | All team members |
+| Documentation | All team members |
+| Presentation | All team members |
+| GitHub Repository Management | All team members |

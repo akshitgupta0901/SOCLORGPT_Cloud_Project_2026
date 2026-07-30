@@ -10,7 +10,9 @@ BCSE355L — Cloud Architecture Design
 Instructor: Dr. Priya V
 
 ## Team Members
-Akshit Gupta (Reg No: 24BIT0397) — individual project, all components completed solely by this student
+- Akshit Gupta (Reg No: 24BIT0397)
+- Abhishek Mitra (Reg No: 24BIT0477)
+- Mehul Srivastava (Reg No: 24BIT0251)
 
 ## Problem Statement
 Security Operation Centers (SOCs) face an escalating volume of cloud-native log data — AWS CloudTrail API events, VPC Flow Logs, GuardDuty findings, and application logs — that far exceeds what analysts can manually triage. Existing SIEM tools rely on static, rule-based correlation, producing high false-positive rates and burying genuine attack signals under routine activity. Most existing LLM-based approaches analyze a single log source in isolation or apply generic text-chunking methods poorly suited to structured, high-volume log formats.
@@ -49,8 +51,8 @@ SOCLORGPT_Cloud_Project_2026/
 └── presentation/          — slide decks and presentation material
 ```
 
-## Individual Contribution
-This project is being completed by a single student, who is responsible for all components: literature survey, research gap analysis, proposed architecture, dataset selection, and (in later phases) implementation and evaluation. See `docs/Work_Distribution.md` for details.
+## Team Contribution
+This project is completed as a team of three. See `docs/Work_Distribution.md` for the breakdown of responsibilities across team members.
 
 ## Project Status
 Phase-I: Literature survey, research gap analysis, proposed architecture, and dataset selection completed. Code implementation not yet started (planned for Phase-II).
